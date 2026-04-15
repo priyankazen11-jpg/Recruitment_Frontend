@@ -1,2 +1,3 @@
-# recruitment-backend
-# recruitment-backend
+Frontend code
+npm install
+npm start
